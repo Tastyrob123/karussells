@@ -12,7 +12,7 @@
 html,body{background:#0b0d18;color:#efe7da;font-family:'Instrument Sans',sans-serif}
 .kopf{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;
   padding:18px 40px;background:#0b0d18ee;border-bottom:1px solid #ffffff14;font-family:'DM Mono',monospace;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-.zaehler{display:flex;gap:14px;align-items:center}
+.zaehler{display:none!important}
 .zaehler button{all:unset;cursor:pointer;width:38px;height:38px;border-radius:50%;border:1px solid #ffffff30;display:grid;place-items:center;font-size:16px}
 .zaehler button:hover{background:#ffffff14}
 .zaehler button:focus-visible{outline:2px solid #d8b98a;outline-offset:3px}
@@ -74,8 +74,6 @@ html,body{background:#0b0d18;color:#efe7da;font-family:'Instrument Sans',sans-se
 const RHYTHMUS = ['blau','creme','tapete','blau','creme','tapete','blau','creme'];
 const FASSUNGEN = [
   {id:'tapete-wechsel',name:'Tapete im Wechsel', tapete:['tapete-blau','tapete-creme']},   // gewählt (Robert 18.12.2026)
-  {id:'tapete-blau',   name:'Tapete auf Blau',   tapete:['tapete-blau','tapete-blau']},
-  {id:'tapete-creme',  name:'Tapete auf Creme',  tapete:['tapete-creme','tapete-creme']},
 ];
 function grund(f, n){
   const r = RHYTHMUS[n-1];
