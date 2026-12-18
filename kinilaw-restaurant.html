@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karussell · Du führst ein Restaurant · KINILAW</title>
+<link rel="stylesheet" href="karussell.css">
+</head>
+<body>
+<div class="kopf">Karussell Restaurants · KINILAW · Tablea <a href="tide-hotel.html">Zum Hotel-Karussell</a></div>
+<div class="blatt" id="blatt"></div>
+<script>
+// Farbwelt KINILAW (Markenbuch): Tablea #4D230D, Dunkel #2A1206, Kokos #F9F4EA, Kokosschale #8A5A3B
+window.HAUS = { gruende: {
+  tablea:       {farbe:'#4D230D', text:'#F9F4EA', lauf:'rgba(249,244,234,.86)', akzent:'#e3b48e', linie:'rgba(249,244,234,.32)'},
+  dunkel:       {farbe:'#2A1206', text:'#F9F4EA', lauf:'rgba(249,244,234,.82)', akzent:'#cf9a72', linie:'rgba(249,244,234,.3)'},
+  kokos:        {farbe:'#F9F4EA', text:'#2A1206', lauf:'rgba(42,18,6,.8)',      akzent:'#8A5A3B', linie:'rgba(42,18,6,.22)', hell:true},
+  'tapete-tablea': {farbe:'#4D230D', tapete:'tapete-kin-dunkel.svg', text:'#F9F4EA', lauf:'rgba(249,244,234,.86)', akzent:'#e3b48e', linie:'rgba(249,244,234,.32)'},
+  'tapete-kokos':  {farbe:'#F1E6D6', tapete:'tapete-kin-hell.svg',   text:'#2A1206', lauf:'rgba(42,18,6,.8)',      akzent:'#8A5A3B', linie:'rgba(42,18,6,.22)', hell:true},
+}};
+window.FOLIEN = [
+  {art:'titel', grund:'dunkel', foto:'unten', bild:'kin-titel.jpg', alt:'Gastraum des Beispielrestaurants KINILAW',
+   titel:'Du führst ein<br>Restaurant.', text:'Vier Situationen aus deinem Alltag und was unsere Werkzeuge dir dabei abnehmen.'},
+  {art:'punkt', grund:'kokos', lage:'unten', nr:'01', titel:'Die Karte wechselt', werkzeug:'Karten &amp; Preislisten',
+   text:'Im Frühjahr kommen neue Gerichte und neue Preise. Du trägst sie einmal ein. Die Karte auf der Website und das PDF für die Druckerei entstehen aus denselben Daten.',
+   bild:'kinilaw-03-carte.jpg', alt:'Werkzeug Karten und Preislisten'},
+  {art:'punkt', grund:'tapete-tablea', lage:'oben', nr:'02', titel:'Über Weihnachten<br>andere Zeiten', werkzeug:'Website bearbeiten',
+   text:'Du änderst die Öffnungszeiten selbst und setzt einen Hinweis für Gäste dazu.',
+   bild:'kinilaw-02-bureau.jpg', alt:'Werkzeug Website bearbeiten'},
+  {art:'punkt', grund:'tablea', lage:'unten', nr:'03', titel:'Samstag, 20 Uhr,<br>voller Service', werkzeug:'Anfragen &amp; Chat',
+   text:'Jemand fragt über die Website nach einem Tisch für acht. Die Anfrage liegt geordnet im Postfach, mit Datum, Personenzahl und Kontakt. Du beantwortest sie nach dem Service.',
+   bild:'kinilaw-04-reception.jpg', alt:'Werkzeug Anfragen und Chat'},
+  {art:'punkt', grund:'tapete-kokos', lage:'oben', nr:'04', titel:'Ein neues Dessert', werkzeug:'Drucksachen &amp; Feed',
+   text:'Es soll auf Instagram und als Tischkarte auf jeden Tisch. Beides entsteht aus Vorlagen mit deinem Logo und in deinen Farben.',
+   bild:'kinilaw-08-imprimerie.jpg', alt:'Werkzeug Drucksachen und Feed'},
+  {art:'schluss', grund:'dunkel', foto:'oben', bild:'kin-schluss.jpg', alt:'Gedeckte Tafel im Beispielrestaurant KINILAW',
+   titel:'Wie sähe das in<br>deinem Restaurant<br>aus?', text:'Schreib uns.'},
+];
+</script>
+<script src="karussell.js"></script>
+</body>
+</html>

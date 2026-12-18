@@ -1,0 +1,41 @@
+/* Zielgruppen-Karussells (TIDE Olive, KINILAW Tablea). Folie 1080 x 1350. */
+@font-face{font-family:Antonio;src:url(fonts/Antonio-normal-100_700.woff2) format('woff2');font-weight:100 700;
+  ascent-override:88%;descent-override:14%;line-gap-override:0%}
+@font-face{font-family:'DM Mono';src:url(fonts/DMMono-normal-400.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Instrument Sans';src:url(fonts/InstrumentSans-normal-400_600.woff2) format('woff2');font-weight:400 600}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#0e0d0a;font-family:'Instrument Sans',sans-serif;color:#eee}
+.kopf{max-width:1240px;margin:0 auto;padding:36px 40px 8px;font-family:'DM Mono',monospace;font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:#bdb6a8}
+.kopf a{color:#e8dcc4;margin-left:22px}
+.blatt{display:grid;grid-template-columns:repeat(3,auto);gap:28px;justify-content:center;padding:24px 40px 60px}
+.platz{width:432px;height:540px;overflow:hidden;border-radius:6px;opacity:0;transform:translateY(40px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.platz.da{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.platz{opacity:1;transform:none;transition:none}}
+.folie{width:1080px;height:1350px;position:relative;overflow:hidden;zoom:.4}
+@media (max-width:1400px){.blatt{grid-template-columns:repeat(2,auto)}}
+@media (max-width:950px){.blatt{grid-template-columns:auto}.platz{width:324px;height:405px}.folie{zoom:.3}}
+.einzeln .kopf{display:none}.einzeln .blatt{display:block;padding:0}.einzeln .platz{width:1080px;height:1350px;border-radius:0;opacity:1;transform:none;transition:none}.einzeln .folie{zoom:1}
+
+/* Farben je Grund: --g Grund, --t Text, --l Lauftext, --z Akzent, --s Linie */
+.folie h1,.folie h2{font-family:Antonio,sans-serif;font-weight:400;color:var(--t);line-height:1.02;letter-spacing:-.005em}
+.folie h1{font-size:132px;text-transform:uppercase}
+.folie h2{font-size:98px}
+.folie .zeile{display:flex;gap:32px;align-items:flex-start}
+.folie .nr{font-family:Antonio,sans-serif;font-weight:300;font-size:98px;line-height:1.02;color:var(--z);flex:none}
+.folie .werkzeug{display:flex;align-items:center;gap:18px;margin-top:34px;font-family:'DM Mono',monospace;font-size:21px;letter-spacing:.34em;color:var(--z);text-transform:uppercase}
+.folie .werkzeug::before{content:"";width:46px;height:2px;background:var(--z)}
+.folie p{font-size:31px;line-height:1.4;color:var(--l);max-width:900px;margin-top:22px}
+.folie .unter{font-size:34px;line-height:1.38;color:var(--l);margin-top:30px;max-width:860px}
+.folie .blk{position:absolute;left:84px;right:84px}
+.folie img.bild{position:absolute;display:block;object-fit:contain;border-radius:16px;
+  box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 60px -20px rgba(0,0,0,.5)}
+.folie.hell img.bild{box-shadow:0 0 0 1px rgba(30,20,10,.08),0 34px 60px -24px rgba(50,35,15,.42)}
+.folie img.foto{position:absolute;display:block;object-fit:cover}
+.folie img.foto.rand{border-radius:16px}
+.fuss{position:absolute;left:84px;right:84px;bottom:58px;height:60px;border-top:2px solid var(--s);display:flex;align-items:flex-end;justify-content:space-between;
+  font-family:'DM Mono',monospace;font-size:23px;letter-spacing:.62em;color:var(--t)}
+.fuss .marke{display:flex;align-items:center;gap:22px}
+.fuss .marke img{width:40px;height:39px}
+.fuss .seite{display:flex;align-items:center;letter-spacing:.5em}
+.fuss .seite i{width:12px;height:12px;border-radius:50%;background:#ff3132;display:inline-block;margin-right:22px}
+.warnung{position:absolute;left:0;right:0;top:0;padding:20px 84px;background:#ff3132;color:#fff;font-size:28px;z-index:9}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karussell · Du bist Hotelier · TIDE</title>
+<link rel="stylesheet" href="karussell.css">
+</head>
+<body>
+<div class="kopf">Karussell Hoteliers · TIDE · Olive <a href="kinilaw-restaurant.html">Zum Restaurant-Karussell</a></div>
+<div class="blatt" id="blatt"></div>
+<script>
+// Farbwelt TIDE (Markenbuch): Olive #63512F, Kiefer #25210F, Kalk #F7EEE0, Olivenholz #948055
+window.HAUS = { gruende: {
+  olive:        {farbe:'#63512F', text:'#F7EEE0', lauf:'rgba(247,238,224,.86)', akzent:'#e2d3a8', linie:'rgba(247,238,224,.34)'},
+  kiefer:       {farbe:'#25210F', text:'#F7EEE0', lauf:'rgba(247,238,224,.82)', akzent:'#c2ad78', linie:'rgba(247,238,224,.3)'},
+  kalk:         {farbe:'#F7EEE0', text:'#25210F', lauf:'rgba(37,33,15,.8)',     akzent:'#7f6c44', linie:'rgba(37,33,15,.24)', hell:true},
+  'tapete-kiefer': {farbe:'#25210F', tapete:'tapete-tide-dunkel.svg', text:'#F7EEE0', lauf:'rgba(247,238,224,.82)', akzent:'#c2ad78', linie:'rgba(247,238,224,.3)'},
+  'tapete-kalk':   {farbe:'#EFE4D0', tapete:'tapete-tide-hell.svg',   text:'#25210F', lauf:'rgba(37,33,15,.8)',     akzent:'#7f6c44', linie:'rgba(37,33,15,.24)', hell:true},
+}};
+window.FOLIEN = [
+  {art:'titel', grund:'olive', foto:'oben', bild:'tide-titel.jpg', alt:'Steg des Beispielhotels TIDE am Elbstrand',
+   titel:'Du bist<br>Hotelier.', text:'Vier Situationen aus dem Alltag eines Hotels und was unsere Werkzeuge dir dabei abnehmen.'},
+  {art:'punkt', grund:'kalk', lage:'oben', nr:'01', titel:'Frühstück<br>ab 6:30 Uhr', werkzeug:'Website bearbeiten',
+   text:'Ab Januar beginnt das Frühstück früher. Auf der Website steht noch 7 Uhr. Du klickst die Zeit an und änderst sie selbst.',
+   bild:'tide-02-bureau.jpg', alt:'Werkzeug Website bearbeiten'},
+  {art:'punkt', grund:'tapete-kiefer', lage:'unten', nr:'02', titel:'23 Uhr, eine Frage<br>zum Hund', werkzeug:'Anfragen &amp; Chat',
+   text:'Der Chat auf deiner Website antwortet mit den Angaben deines Hauses. Weiss er etwas nicht, schickt der Gast die Frage an die Rezeption. Du trägst die Antwort einmal ein, ab dann kennt der Chat sie.',
+   bild:'tide-04-reception.jpg', alt:'Werkzeug Anfragen und Chat'},
+  {art:'punkt', grund:'olive', lage:'oben', nr:'03', titel:'Neue Preise<br>auf der Weinkarte', werkzeug:'Karten &amp; Preislisten',
+   text:'Du änderst sie an einer Stelle. Die Karte auf der Website und das PDF für die Druckerei entstehen aus denselben Daten.',
+   bild:'tide-03-carte.jpg', alt:'Werkzeug Karten und Preislisten'},
+  {art:'punkt', grund:'tapete-kalk', lage:'unten', nr:'04', titel:'Silvester steht an', werkzeug:'Drucksachen &amp; Feed',
+   text:'Du brauchst Tischkarten für den Abend und einen Beitrag auf Instagram. Beides entsteht aus Vorlagen mit deinem Logo und in deinen Farben, als PDF für die Druckerei oder als Bild.',
+   bild:'tide-08-imprimerie.jpg', alt:'Werkzeug Drucksachen und Feed'},
+  {art:'schluss', grund:'kiefer', foto:'unten', bild:'tide-schluss.jpg', alt:'Empfang des Beispielhotels TIDE',
+   titel:'Wie sähe das in<br>deinem Hotel aus?', text:'Schreib uns.'},
+];
+</script>
+<script src="karussell.js"></script>
+</body>
+</html>
